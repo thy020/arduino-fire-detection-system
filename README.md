@@ -1,4 +1,4 @@
-# Arduino Due - Fire Detection System
+# Fire Detection System - Arduino Due
 
 An environmental monitoring and fire-alert station built on the Arduino Due.
 It reads temperature, humidity, pressure and gas resistance (BME680) plus
