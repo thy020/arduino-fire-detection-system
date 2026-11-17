@@ -174,7 +174,3 @@ fire_detection/
 ├── storage.ino          SD logging and auto-save
 └── watchdog.ino         watchdog timer
 ```
-
-## License
-
-MIT. See [LICENSE](LICENSE).
